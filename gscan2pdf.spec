@@ -38,7 +38,10 @@ Requires:	perl(PDF::Builder) >= 3.022
 Requires:	perl(Readonly)
 Requires:	perl(Set::IntSpan) >= 1.10
 Requires:	perl(Try::Tiny)
-Requires:	sane-frontends
+# scanimage comes from sane-backends. scanadf is in sane-frontends, which
+# still links GIMP 2 and cannot be installed. The scanadf frontend is
+# hidden when that binary is missing.
+Requires:	sane-backends
 Requires:	unpaper >= 0.4.2
 Requires:	xdg-utils
 
