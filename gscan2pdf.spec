@@ -12,6 +12,7 @@ BuildRequires:	gettext
 BuildRequires:	imagemagick
 BuildRequires:	make
 BuildRequires:	perl-devel
+BuildRequires:	perl(Pod::Html)
 Requires:	djvulibre
 Requires:	gocr
 Requires:	imagemagick
