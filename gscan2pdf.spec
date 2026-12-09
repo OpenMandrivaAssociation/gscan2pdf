@@ -1,3 +1,7 @@
+# Gtk3::Entry is a class created by the Gtk3 introspection binding.
+# It is not a separate Perl module.
+%global __requires_exclude ^perl\\(Gtk3::Entry\\)$
+
 Name:		gscan2pdf
 Summary:	Produces multipage PDFs from a scan
 Version:	2.13.5
@@ -23,6 +27,7 @@ Requires:	perl(Filesys::Df)
 Requires:	perl(Glib) >= 1.210
 Requires:	perl(GooCanvas2)
 Requires:	perl(Gtk3)
+Requires:	perl(Gtk3::ImageView)
 Requires:	perl(Gtk3::SimpleList)
 Requires:	perl(Image::Magick)
 Requires:	perl(Image::Sane)
